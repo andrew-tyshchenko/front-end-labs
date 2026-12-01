@@ -1,0 +1,66 @@
+/* Завдання 2: той самий макет за допомогою Flexbox */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: #d3d3d3;
+  color: #1a1a2e;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.page {
+  width: 90%;
+  margin: 20px auto;
+  padding: 8% 0;
+  background-color: #fefefe;
+}
+
+/* Вертикальний flex-контейнер: шапка, колонки, підвал */
+.container {
+  display: flex;
+  flex-direction: column;
+  width: 83%;
+  margin: 0 auto;
+}
+
+h1,
+h2 {
+  margin: 0 0 10px;
+  font-size: 1.5em;
+}
+
+.header,
+.footer {
+  min-height: 60px;
+  padding: 12px;
+  background-color: #239ec6;
+  text-align: center;
+}
+
+.header h1,
+.footer p {
+  margin: 0;
+  font-size: 1.5em;
+  font-weight: bold;
+}
+
+/* Колонки: горизонтальний flex-контейнер */
+.columns {
+  display: flex;
+}
+
+.col {
+  flex: 0 0 50%;            /* не росте, не стискається, ширина 50% */
+  min-height: 220px;
+  padding: 20px;
+}
+
+.col-left {
+  background-color: #9191fb;
+}
+
+.col-right {
+  background-color: #ade4f6;
+}

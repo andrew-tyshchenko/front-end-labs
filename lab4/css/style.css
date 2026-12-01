@@ -1,0 +1,45 @@
+body {
+  font-family: Arial, sans-serif;
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+  line-height: 1.5;
+}
+
+/* Елементи, на які можна клікати (завдання 1) */
+.clickable {
+  cursor: pointer;
+  padding: 6px 8px;
+  transition: background-color 0.2s, color 0.2s;
+}
+
+/* Галерея зображень (завдання 2) */
+.gallery {
+  overflow-x: auto;
+}
+
+.gallery a {
+  display: block;
+  margin-bottom: 10px;
+}
+
+.gallery img {
+  display: block;
+  max-width: none;
+  height: auto;
+}
+
+.buttons {
+  margin: 10px 0 30px;
+}
+
+.buttons button {
+  padding: 6px 14px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.buttons button:disabled {
+  cursor: not-allowed;
+  opacity: 0.5;
+}

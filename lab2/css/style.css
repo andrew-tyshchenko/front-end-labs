@@ -1,0 +1,29 @@
+/* Завдання 2: світлофор за допомогою position (варіант 1) */
+body {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+}
+
+.traffic-light {
+  position: relative;       /* контейнер для абсолютно позиціонованих кіл */
+  width: 92px;
+  height: 214px;
+  background-color: #d9d9d9;
+  border: 1px solid #000000;
+  border-radius: 14px;
+  box-sizing: border-box;
+}
+
+.light {
+  position: absolute;       /* позиція відліковується від краю .traffic-light */
+  left: 19px;
+  width: 52px;
+  height: 52px;
+  border: 1px solid #000000;
+  border-radius: 50%;
+  box-sizing: border-box;
+}
+
+.red    { top: 10px;  background-color: #ff0000; }
+.yellow { top: 82px;  background-color: #ffff00; }
+.green  { top: 154px; background-color: #00b050; }

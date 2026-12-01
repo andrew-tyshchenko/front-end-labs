@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="keywords" content="Тищенко Андрій, ІС-41, КПІ, ФІОТ, JavaScript, DOM, лабораторна робота 4, Київ">
+  <meta name="description" content="Лабораторна робота №4: доступ до об'єктів і властивостей через DOM. Тищенко Андрій Борисович, ІС-41, варіант 1.">
+  <title>Тищенко А.Б., ІС-41, ЛР №4, варіант 1</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <!-- Елементи body нумеруються по порядку: 1 - h2, 2 - абзац про народження, 3 - абзац про освіту ... -->
+  <h2>Тищенко Андрій Борисович</h2>
+
+  <!-- Елемент №2: (131 mod 10) + 1 = 2. Доступ у JS: getElementById('item-2') -->
+  <p id="item-2" class="clickable">Дата і місце народження: 5 березня 2007 року, місто Суми.</p>
+
+  <!-- Елемент №3 (наступний). Доступ у JS: querySelector('.item-3') -->
+  <p class="clickable item-3">Освіта: Сумська гімназія №1 (м. Суми); Національний технічний університет України «Київський політехнічний інститут імені Ігоря Сікорського», факультет інформатики та обчислювальної техніки (ФІОТ), м. Київ.</p>
+
+  <h3>Хобі</h3>
+  <ul>
+    <li>Комп'ютерні ігри</li>
+    <li>Музика</li>
+    <li>Футбол</li>
+    <li>Баскетбол</li>
+  </ul>
+
+  <h3>Улюблені книги та фільми</h3>
+  <ol>
+    <li>Книга «Сицілієць»</li>
+    <li>Фільм «Втеча з Шоушенка»</li>
+    <li>Фільм «Вітер дужчає»</li>
+  </ol>
+
+  <h3>Моє улюблене місто — Київ</h3>
+  <p>Київ — столиця України, що розкинулася на берегах Дніпра. Це місто, де давня історія поєднується з сучасним ритмом життя: Софійський собор і Києво-Печерська лавра, затишні вулички Подолу, Андріївський узвіз та жвавий Хрещатик. Особливо мені подобаються київські парки на схилах Дніпра та краєвиди на місто з його пагорбів. У Києві я навчаюся, тому це місто стало для мене рідним.</p>
+
+  <div id="gallery" class="gallery">
+    <a href="https://kyivcity.gov.ua/" target="_blank" rel="noopener">
+      <img src="https://f.discover.ua/photo/1129/ht4Ov.jpg" alt="Фото міста Київ" width="600">
+    </a>
+  </div>
+
+  <div class="buttons">
+    <button type="button" id="btn-add">Додати</button>
+    <button type="button" id="btn-increase">Збільшити</button>
+    <button type="button" id="btn-decrease">Зменшити</button>
+    <button type="button" id="btn-remove">Видалити</button>
+  </div>
+</body>
+</html>

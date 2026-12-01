@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Лабораторна робота №2: таблиця HTML-5 та зображення засобами CSS-3 (position). Тищенко Андрій Борисович, ІС-41, варіант 1.">
+  <title>Тищенко А.Б., ІС-41, ЛР №2, варіант 1</title>
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    /* Завдання 1: стилі таблиці (в цьому ж файлі) */
+    table.variant1 {
+      border-collapse: collapse;
+      table-layout: fixed;
+      width: 800px;
+      color: #DDE4E6; /* контрастний колір тексту для обох фонів */
+    }
+    table.variant1 td {
+      border: 2px solid #333333;
+      height: 50px;
+      padding: 4px;
+      text-align: center;
+      vertical-align: middle;
+      transition: background-color 0.3s;
+    }
+    /* 1-й рядок (верхня частина таблиці): #018f8f, при наведенні - колір 2-го рядка */
+    tbody.row1 td { background-color: #298AA6; }
+    tbody.row1:hover td { background-color: #BAA794; }
+    /* 2-й рядок (нижня частина таблиці): #f5f501, при наведенні - колір 1-го рядка */
+    tbody.row2 td { background-color: #BAA794; }
+    tbody.row2:hover td { background-color: #298AA6; }
+  </style>
+</head>
+<body>
+  <h1>Лабораторна робота №2</h1>
+
+  <h2>Завдання 1. Таблиця (варіант 1)</h2>
+  <table class="variant1">
+    <colgroup>
+      <col style="width: 25%">
+      <col style="width: 25%">
+      <col style="width: 25%">
+      <col style="width: 12.5%">
+      <col style="width: 12.5%">
+    </colgroup>
+    <!-- 1-й рядок: ПІБ виконавця (кожне слово в окремій комірці) -->
+    <tbody class="row1">
+      <tr>
+        <td colspan="2" rowspan="2">Тищенко</td>
+        <td>Андрій</td>
+        <td rowspan="2"></td>
+        <td rowspan="2"></td>
+      </tr>
+      <tr>
+        <td>Борисович</td>
+      </tr>
+    </tbody>
+    <!-- 2-й рядок: група, номер лабораторної роботи, номер варіанту -->
+    <tbody class="row2">
+      <tr>
+        <td>ІС-41</td>
+        <td rowspan="2">Лабораторна робота №2</td>
+        <td rowspan="2">Варіант 1</td>
+        <td colspan="2" rowspan="2"></td>
+      </tr>
+      <tr>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h2>Завдання 2. Світлофор (position)</h2>
+  <div class="traffic-light">
+    <div class="light red"></div>
+    <div class="light yellow"></div>
+    <div class="light green"></div>
+  </div>
+</body>
+</html>

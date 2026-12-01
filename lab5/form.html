@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Лабораторна робота №5, завдання 1: форма з перевіркою даних регулярними виразами JavaScript.">
+  <title>Тищенко А.Б., ІС-41, ЛР №5, варіант 11 (форма)</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/form.js" defer></script>
+</head>
+<body>
+  <h1>Форма для заповнення</h1>
+  <p><a href="index.html">← До списку завдань</a></p>
+
+  <!-- Варіант 11 за таблицею 1: рядки 1, 4, 6, 7, 8 таблиці 2 -->
+  <form id="info-form" class="form-box" novalidate>
+    <div class="field" data-field="fullName">
+      <label for="fullName">ПІБ</label>
+      <input type="text" id="fullName" name="fullName" placeholder="Іванов І.І." autocomplete="off">
+      <p class="error-message"></p>
+    </div>
+
+    <div class="field" data-field="phone">
+      <label for="phone">Телефон</label>
+      <input type="text" id="phone" name="phone" placeholder="(099)-123-45-67" inputmode="numeric" autocomplete="off">
+      <p class="error-message"></p>
+    </div>
+
+    <div class="field" data-field="faculty">
+      <label for="faculty">Факультет</label>
+      <input type="text" id="faculty" name="faculty" placeholder="ФІОТ" maxlength="6" autocomplete="off">
+      <p class="error-message"></p>
+    </div>
+
+    <div class="field" data-field="birthDate">
+      <label for="birthDate">Дата народження</label>
+      <input type="text" id="birthDate" name="birthDate" placeholder="01.01.2000" autocomplete="off">
+      <p class="error-message"></p>
+    </div>
+
+    <div class="field" data-field="address">
+      <label for="address">Адреса</label>
+      <input type="text" id="address" name="address" placeholder="м. Київ" autocomplete="off">
+      <p class="error-message"></p>
+    </div>
+
+    <button type="submit" class="submit">Підтвердити</button>
+  </form>
+
+  <!-- Запасний варіант виведення, якщо браузер заблокував нове вікно -->
+  <div id="result-panel" class="result-panel" hidden></div>
+</body>
+</html>

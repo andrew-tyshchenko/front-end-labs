@@ -1,0 +1,68 @@
+/* Завдання 1: блочна верстка за допомогою float, ширини у відсотках */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: #d3d3d3;
+  color: #1a1a2e;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.page {
+  width: 90%;
+  margin: 20px auto;
+  padding: 8% 0;
+  background-color: #fefefe;
+}
+
+.container {
+  width: 83%;
+  margin: 0 auto;
+}
+
+h1,
+h2 {
+  margin: 0 0 10px;
+  font-size: 1.5em;
+}
+
+.header,
+.footer {
+  width: 100%;
+  min-height: 60px;
+  padding: 12px;
+  background-color: #239ec6;
+  text-align: center;
+}
+
+.header h1,
+.footer p {
+  margin: 0;
+  font-size: 1.5em;
+  font-weight: bold;
+}
+
+/* Колонки: float + ширина у відсотках */
+.col {
+  float: left;
+  width: 50%;
+  min-height: 220px;
+  padding: 20px;
+}
+
+.col-left {
+  background-color: #9191fb;
+}
+
+.col-right {
+  background-color: #ade4f6;
+}
+
+/* Очищення обтікання, щоб підвал не піднімався вгору */
+.columns::after {
+  content: "";
+  display: block;
+  clear: both;
+}
