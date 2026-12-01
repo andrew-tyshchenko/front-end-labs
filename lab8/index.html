@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="keywords" content="Тищенко Андрій, ІС-41, КПІ, ФІОТ, HTML5, CSS3, адаптивна верстка, лабораторна робота 8, Repair">
+  <meta name="description" content="Лабораторна робота №8: верстка сайту Repair за макетом (HTML5 + CSS3, адаптивний дизайн). Тищенко Андрій Борисович, ІС-41, варіант 11.">
+  <title>Тищенко А.Б., ІС-41, ЛР №8, варіант 11</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Набір SVG-іконок (використовуються через <use>) -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <symbol id="i-logo" viewBox="0 0 32 32">
+      <path fill="currentColor" d="M3 3h8l1.5 9a3.5 3.5 0 0 0 7 0L21 3h8l-2 11c-1 5-4 8-7 9v6h-8v-6c-3-1-6-4-7-9z"/>
+    </symbol>
+    <symbol id="i-chevron-down" viewBox="0 0 24 24"><path d="M5 9l7 7 7-7" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-chevron-right" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-diamond" viewBox="0 0 32 32"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><path d="M9 5h14l6 8-13 15L3 13z"/><path d="M3 13h26M12 5l-3 8 7 15 7-15-3-8"/></g></symbol>
+    <symbol id="i-phone" viewBox="0 0 32 32"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"><path d="M3 13c0-5 6-8 13-8s13 3 13 8v2h-7v-3h-12v3H3z"/><path d="M6 17l-2 9a2 2 0 0 0 2 2h20a2 2 0 0 0 2-2l-2-9"/><circle cx="16" cy="22" r="3.5"/></g></symbol>
+    <symbol id="i-funnel" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"><ellipse cx="24" cy="12" rx="13" ry="3.5"/><path d="M11 12l11 15v14l4-3V27l11-15"/></g></symbol>
+    <symbol id="i-layers" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"><path d="M24 10l17 7-17 7-17-7z"/><path d="M7 24l17 7 17-7"/><path d="M7 31l17 7 17-7"/></g></symbol>
+    <symbol id="i-paw" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><ellipse cx="11" cy="22" rx="3.5" ry="5" transform="rotate(-20 11 22)"/><ellipse cx="19" cy="13" rx="3.5" ry="5.5"/><ellipse cx="29" cy="13" rx="3.5" ry="5.5"/><ellipse cx="37" cy="22" rx="3.5" ry="5" transform="rotate(20 37 22)"/><path d="M24 24c-6 0-11 6-11 11 0 4 3 5 6 4 3-1 3-1 5-1s2 0 5 1c3 1 6 0 6-4 0-5-5-11-11-11z"/></g></symbol>
+    <symbol id="i-smile" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="24" cy="24" r="17"/><path d="M15 27c2 5 6 7 9 7s7-2 9-7z" stroke-linejoin="round"/><path d="M17 18v3M31 18v3"/></g></symbol>
+    <symbol id="i-arrows" viewBox="0 0 100 30"><g fill="none" stroke="currentColor" stroke-width="1" stroke-dasharray="3 2"><path d="M2 11h88M90 11l-8-8M2 20h88M10 29l-8-9" /></g></symbol>
+  </svg>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="logo" aria-label="Repair — на головну">
+        <svg class="logo-icon" aria-hidden="true"><use href="#i-logo"/></svg>
+        <span>Repair</span>
+      </a>
+
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Відкрити меню">
+      <label for="nav-toggle" class="burger" aria-hidden="true"><span></span></label>
+
+      <nav class="main-nav" aria-label="Головне меню">
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#service">Service</a></li>
+          <li><a href="#feedback">Feedback</a></li>
+          <li class="has-sub">
+            <a href="#faq" aria-haspopup="true">Blog <svg class="chev" aria-hidden="true"><use href="#i-chevron-down"/></svg></a>
+            <ul class="submenu">
+              <li><a href="#faq">Blog Home</a></li>
+              <li><a href="#process">Blog Details</a></li>
+            </ul>
+          </li>
+          <li><a href="#stats">Elements</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. Hero -->
+    <section class="hero" id="home">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <p class="hero-kicker">Don’t look further, this is our leader</p>
+          <h1>All things need to repair</h1>
+          <p class="hero-lead">Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim. sed do eiusmod tempor incididunt..</p>
+          <a href="#contact" class="btn btn-white">Get started</a>
+        </div>
+      </div>
+      <img class="hero-man" src="img/hero-man.svg" alt="Ілюстрація: майстер із ноутбуком показує великий палець">
+    </section>
+
+    <!-- 2. Що ми пропонуємо -->
+    <section class="offer" id="service">
+      <div class="container">
+        <header class="section-head">
+          <h2>What we Offer to our Supporters</h2>
+          <p>Who are in extremely love with eco friendly system..</p>
+        </header>
+        <div class="offer-grid">
+          <article class="offer-card">
+            <img src="img/service-1.svg" alt="Ремонт електроніки">
+            <h3>Popular Uses Of The Internet</h3>
+            <p>inappropriate behavior is oftenlaug hed off as “boys will be boys,” women face higher conduct women face higher conduct.</p>
+          </article>
+          <article class="offer-card">
+            <img src="img/service-2.svg" alt="Пінцет і плата">
+            <h3>Protective Preventative</h3>
+            <p>inappropriate behavior is oftenlaug hed off as “boys will be boys,” women face higher conduct women face higher conduct.</p>
+          </article>
+          <article class="offer-card">
+            <img src="img/service-3.svg" alt="Консультація клієнтці">
+            <h3>Download Free Songs</h3>
+            <p>inappropriate behavior is oftenlaug hed off as “boys will be boys,” women face higher conduct women face higher conduct.</p>
+          </article>
+          <article class="offer-card">
+            <img src="img/service-4.svg" alt="Майстер ремонтує плату">
+            <h3>A Discount Toner Cartridge</h3>
+            <p>inappropriate behavior is oftenlaug hed off as “boys will be boys,” women face higher conduct women face higher conduct.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Про нас -->
+    <section class="about" id="about">
+      <div class="about-text">
+        <h2>We can fix all types<br>of computer &amp; mobiles</h2>
+        <p class="about-lead">inappropriate behavior is often laughed off as “boys will be boys,” women face higher conduct standards especially in the workplace. That’s why it’s crucial that, as women, our behavior on the job is beyond reproach.</p>
+        <div class="features">
+          <div class="feature">
+            <svg class="feature-icon" aria-hidden="true"><use href="#i-diamond"/></svg>
+            <h3>Expert Services</h3>
+            <p>Usage of the Internet is becoming more common due to rapid advancement of technology.</p>
+          </div>
+          <div class="feature">
+            <svg class="feature-icon" aria-hidden="true"><use href="#i-phone"/></svg>
+            <h3>Great Support</h3>
+            <p>Usage of the Internet is becoming more common due to rapid advancement of technology.</p>
+          </div>
+        </div>
+      </div>
+      <div class="about-photo">
+        <img src="img/about.svg" alt="Чоловік і жінка з ноутбуком">
+      </div>
+    </section>
+
+    <!-- 4. Знижка та форма -->
+    <section class="estimate" id="contact">
+      <div class="container estimate-inner">
+        <div class="estimate-text">
+          <h2>Enjoy 25% Seasonal Discount!</h2>
+          <p>inappropriate behavior is often laughed off as “boys will be boys,” women face higher conduct standards especially in the workplace. That’s why it’s crucial.</p>
+          <a href="#contact" class="btn btn-white">Order service now</a>
+        </div>
+        <form class="estimate-form" action="#" method="post">
+          <h3>Get a free Estimate</h3>
+          <label class="sr-only" for="f-name">Your name</label>
+          <input type="text" id="f-name" name="name" placeholder="Your name" autocomplete="name">
+          <div class="form-row">
+            <div>
+              <label class="sr-only" for="f-phone">Phone</label>
+              <input type="tel" id="f-phone" name="phone" placeholder="Phone" autocomplete="tel">
+            </div>
+            <div>
+              <label class="sr-only" for="f-email">Email</label>
+              <input type="email" id="f-email" name="email" placeholder="Email" autocomplete="email">
+            </div>
+          </div>
+          <label class="sr-only" for="f-msg">Message</label>
+          <textarea id="f-msg" name="message" rows="5" placeholder="Messege"></textarea>
+          <button type="submit" class="btn btn-purple">Get estimate</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- 5. Процес роботи -->
+    <section class="process" id="process">
+      <div class="container">
+        <header class="section-head">
+          <h2>Our Working Process</h2>
+          <p>It won’t be a bigger problem to find one video game lover in your neighbor. Since the introduction of Virtual Game</p>
+        </header>
+        <ol class="steps">
+          <li class="step">
+            <span class="step-box"><svg aria-hidden="true"><use href="#i-funnel"/></svg></span>
+            <h3>Detect problem</h3>
+          </li>
+          <li class="step-arrow" aria-hidden="true"><svg><use href="#i-arrows"/></svg></li>
+          <li class="step">
+            <span class="step-box"><svg aria-hidden="true"><use href="#i-layers"/></svg></span>
+            <h3>Split solution into parts</h3>
+          </li>
+          <li class="step-arrow" aria-hidden="true"><svg><use href="#i-arrows"/></svg></li>
+          <li class="step">
+            <span class="step-box"><svg aria-hidden="true"><use href="#i-paw"/></svg></span>
+            <h3>Analyzing method</h3>
+          </li>
+          <li class="step-arrow" aria-hidden="true"><svg><use href="#i-arrows"/></svg></li>
+          <li class="step">
+            <span class="step-box"><svg aria-hidden="true"><use href="#i-smile"/></svg></span>
+            <h3>Final result comes out</h3>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 6. FAQ -->
+    <section class="faq" id="faq">
+      <div class="container">
+        <header class="section-head">
+          <h2>Frequently Asked Questions</h2>
+          <p>Who are in extremely love with eco friendly system.</p>
+        </header>
+        <div class="accordion">
+          <details name="faq" open>
+            <summary>Success <svg aria-hidden="true"><use href="#i-chevron-down"/></svg></summary>
+            <p>For many of us, our very first experience of learning about the celestial bodies begins when we saw our first full moon in the sky. It is truly a magnificent view even to the naked eye. If the night is clear, you can see amazing detail of the lunar surface just star gazing on in your back yard.</p>
+          </details>
+          <details name="faq">
+            <summary>Info <svg aria-hidden="true"><use href="#i-chevron-right"/></svg></summary>
+            <p>Usage of the Internet is becoming more common due to rapid advancement of technology. It won’t be a bigger problem to find one video game lover in your neighbor.</p>
+          </details>
+          <details name="faq">
+            <summary>Danger <svg aria-hidden="true"><use href="#i-chevron-right"/></svg></summary>
+            <p>Inappropriate behavior is often laughed off as “boys will be boys,” women face higher conduct standards especially in the workplace.</p>
+          </details>
+          <details name="faq">
+            <summary>Warning <svg aria-hidden="true"><use href="#i-chevron-right"/></svg></summary>
+            <p>Accessories. Here you can find the best computer accessory for your laptop, monitor, printer, scanner, speaker, projector, hardware and more.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Показники -->
+    <section class="stats" id="stats">
+      <div class="container">
+        <ul class="stats-grid">
+          <li class="stat">
+            <svg class="ring" viewBox="0 0 140 140" role="img" aria-label="80%"><circle class="ring-track" cx="70" cy="70" r="68"/><circle class="ring-value" cx="70" cy="70" r="68" pathLength="100" stroke-dasharray="80 100"/></svg>
+            <span class="stat-num">80%</span>
+            <span class="stat-label">Web design</span>
+          </li>
+          <li class="stat">
+            <svg class="ring" viewBox="0 0 140 140" role="img" aria-label="75%"><circle class="ring-track" cx="70" cy="70" r="68"/><circle class="ring-value" cx="70" cy="70" r="68" pathLength="100" stroke-dasharray="75 100"/></svg>
+            <span class="stat-num">75%</span>
+            <span class="stat-label">UI / UX design</span>
+          </li>
+          <li class="stat">
+            <svg class="ring" viewBox="0 0 140 140" role="img" aria-label="60%"><circle class="ring-track" cx="70" cy="70" r="68"/><circle class="ring-value" cx="70" cy="70" r="68" pathLength="100" stroke-dasharray="60 100"/></svg>
+            <span class="stat-num">60%</span>
+            <span class="stat-label">Mobile app</span>
+          </li>
+          <li class="stat">
+            <svg class="ring" viewBox="0 0 140 140" role="img" aria-label="90%"><circle class="ring-track" cx="70" cy="70" r="68"/><circle class="ring-value" cx="70" cy="70" r="68" pathLength="100" stroke-dasharray="90 100"/></svg>
+            <span class="stat-num">90%</span>
+            <span class="stat-label">Web development</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 8. Відгуки -->
+    <section class="feedback" id="feedback">
+      <div class="container">
+        <header class="section-head section-head-light">
+          <h2>Feedback from our real clients</h2>
+          <p>It won’t be a bigger problem to find one video game lover in your neighbor. Since the introduction of Virtual Game.</p>
+        </header>
+        <div class="reviews">
+          <figure class="review">
+            <img src="img/client-1.svg" alt="Клієнтка Mark Alviro Wiens">
+            <blockquote>Accessories Here you can find the best computer accessory for your laptop, monitor, printer, scanner, speaker, projector, hardware and more. laptop accessory</blockquote>
+            <figcaption><strong>Mark Alviro Wiens</strong><span>CEO at Google</span></figcaption>
+          </figure>
+          <figure class="review">
+            <img src="img/client-2.svg" alt="Клієнтка Mark Alviro Wiens">
+            <blockquote>Accessories Here you can find the best computer accessory for your laptop, monitor, printer, scanner, speaker, projector, hardware and more. laptop accessory</blockquote>
+            <figcaption><strong>Mark Alviro Wiens</strong><span>CEO at Google</span></figcaption>
+          </figure>
+          <figure class="review">
+            <img src="img/client-3.svg" alt="Клієнтка Mark Alviro Wiens">
+            <blockquote>Accessories Here you can find the best computer accessory for your laptop, monitor, printer, scanner, speaker, projector, hardware and more. laptop accessory</blockquote>
+            <figcaption><strong>Mark Alviro Wiens</strong><span>CEO at Google</span></figcaption>
+          </figure>
+        </div>
+        <div class="dots" aria-hidden="true"><span></span><span class="active"></span><span></span></div>
+      </div>
+    </section>
+  </main>
+
+</body>
+</html>
