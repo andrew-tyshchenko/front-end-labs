@@ -10,6 +10,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
 
@@ -136,7 +137,7 @@
           <p>inappropriate behavior is often laughed off as “boys will be boys,” women face higher conduct standards especially in the workplace. That’s why it’s crucial.</p>
           <a href="#contact" class="btn btn-white">Order service now</a>
         </div>
-        <form class="estimate-form" action="#" method="post">
+        <form class="estimate-form" id="estimate-form" action="#" method="post" novalidate>
           <h3>Get a free Estimate</h3>
           <label class="sr-only" for="f-name">Your name</label>
           <input type="text" id="f-name" name="name" placeholder="Your name" autocomplete="name">
@@ -153,6 +154,7 @@
           <label class="sr-only" for="f-msg">Message</label>
           <textarea id="f-msg" name="message" rows="5" placeholder="Messege"></textarea>
           <button type="submit" class="btn btn-purple">Get estimate</button>
+          <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
         </form>
       </div>
     </section>

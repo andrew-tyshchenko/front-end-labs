@@ -196,6 +196,11 @@ h3 { font-size: 16px; }
 .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
 .estimate-form .btn { display: block; margin-left: auto; padding: 8px 26px; }
 
+/* повідомлення під формою (показує script.js) */
+.form-status { margin-top: 14px; padding: 0; font-size: 13px; font-weight: 400; color: #fff; text-align: right; min-height: 1.8em; }
+.form-status.is-error { color: #fff3b0; }
+.estimate-form input.is-invalid, .estimate-form textarea.is-invalid { border-color: #fff3b0; box-shadow: 0 0 0 1px #fff3b0; }
+
 /* ===== 5. Процес ===== */
 .process { padding: 110px 0 90px; }
 .steps { display: flex; align-items: flex-start; justify-content: center; }
